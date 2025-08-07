@@ -31,7 +31,7 @@
     "protractor": "4.0.10",
     "protractor-uisref-locator": "^1.2.0",
     "shelljs": "^0.5.3",
-    "tmp": "0.0.28"
+    "tmp": "0.2.4"
   },
   "scripts": {
     "delete-all-containers": "docker rm $(docker ps --no-trunc -aq)",
